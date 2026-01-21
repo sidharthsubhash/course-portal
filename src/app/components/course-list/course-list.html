@@ -1,0 +1,33 @@
+<h2 class="page-heading">Available Courses</h2>
+
+<div *ngIf="courses.length === 0" class="empty-state">
+  No courses available.
+</div>
+
+<div class="course-grid" *ngIf="courses.length > 0">
+  <mat-card *ngFor="let course of courses" class="course-card">
+
+    <div class="top">
+      <span class="category">{{ course.category }}</span>
+      <span class="level">{{ course.level }}</span>
+    </div>
+
+    <h3 class="title">{{ course.title }}</h3>
+
+    <p class="description">
+      {{ course.description }}
+    </p>
+
+    <div class="meta">
+      <span>{{ course.duration }}</span>
+    </div>
+
+    <div class="footer">
+      <button mat-button class="link-btn"
+              [routerLink]="['/course', course.id]">
+        View course
+      </button>
+    </div>
+
+  </mat-card>
+</div>

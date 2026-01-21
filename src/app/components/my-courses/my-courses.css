@@ -1,0 +1,128 @@
+/* Wrapper */
+.mycourses-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px 15px;
+  background-color: #f8f9fa; /* Consistent light background */
+  min-height: 80vh;
+}
+
+/* Main card */
+.mycourses-card {
+  width: 100%;
+  max-width: 1000px;
+  background: #ffffff;
+  border-radius: 24px; /* Softer corners */
+  padding: 40px;
+
+  /* Replaced Red border with modern shadow */
+  border: none;
+  box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Page Title */
+.mycourses-title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700; /* Reduced from 900 */
+  color: #2d3748; /* Dark Slate */
+  margin-bottom: 30px;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+/* Empty state - Modern Dashed Look */
+.empty-box {
+  text-align: center;
+  padding: 50px;
+  border-radius: 18px;
+  background: #f7fafc; /* Very light cool gray */
+  border: 2px dashed #cbd5e0; /* Subtle dashed border */
+}
+
+.empty-box h3 {
+  margin: 0;
+  font-weight: 700;
+  color: #4a5568;
+}
+
+.empty-box p {
+  margin-top: 10px;
+  color: #718096;
+  font-weight: 400;
+}
+
+/* Table Container */
+.table-area {
+  overflow-x: auto;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+/* Actual Table */
+.enroll-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+/* Table Header */
+.enroll-table thead th {
+  padding: 18px;
+  text-align: left;
+
+  /* The "Lumina" Blue-Purple Gradient */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Table Cells */
+.enroll-table tbody td {
+  padding: 18px;
+  border-bottom: 1px solid #e2e8f0; /* Light gray divider */
+  color: #4a5568;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+/* Row hover effect */
+.enroll-table tbody tr:hover {
+  background-color: #f7fafc; /* Very subtle highlight */
+}
+
+/* Course name highlight */
+.course-name {
+  font-weight: 700;
+  color: #5a67d8; /* Indigo/Blue instead of Red */
+}
+
+.student-name {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+/* Remove button - Soft Warning Style */
+.remove-btn {
+  /* A softer Red/Pink gradient for "Danger" actions */
+  background: linear-gradient(135deg, #fc8181 0%, #f56565 100%);
+
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 50px; /* Pill shape */
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0px 4px 10px rgba(245, 101, 101, 0.3);
+  transition: all 0.2s ease;
+}
+
+.remove-btn:hover {
+  box-shadow: 0px 8px 15px rgba(245, 101, 101, 0.4);
+  transform: translateY(-2px);
+}

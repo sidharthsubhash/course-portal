@@ -1,0 +1,208 @@
+/* =========================
+   PAGE BASE
+   ========================= */
+.detail-wrapper {
+  min-height: 100vh;
+  background: radial-gradient(
+    1200px 600px at 20% -10%,
+    #6f85be 0%,
+    #abb5d8 60%,
+    #d6d9e6 100%
+  );
+  padding: 70px 90px;
+  font-family: 'Inter', sans-serif;
+  color: #000000;
+}
+
+/* =========================
+   HERO / TITLE SECTION
+   ========================= */
+.title-card {
+  max-width: 1100px;
+  margin-bottom: 70px;
+}
+
+.course-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #000000;
+  margin-bottom: 14px;
+  letter-spacing: -0.5px;
+}
+
+.course-desc {
+  font-size: 17px;
+  max-width: 700px;
+  line-height: 1.75;
+  color: #000000;
+}
+
+/* =========================
+   INFO BADGES (FLAT)
+   ========================= */
+.info-badges {
+  display: flex;
+  gap: 14px;
+  margin-top: 26px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #05222e;
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  border-radius: 6px;
+}
+
+/* =========================
+   SECTION CONTAINER
+   ========================= */
+.section-card {
+  max-width: 1100px;
+  margin-bottom: 60px;
+}
+
+/* =========================
+   SECTION HEADING
+   ========================= */
+.section-heading {
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #000000;
+  margin-bottom: 28px;
+}
+
+/* =========================
+   INSTRUCTOR TABLE (FLAT)
+   ========================= */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.info-table tr {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.info-table th {
+  width: 30%;
+  padding: 18px 0;
+  text-align: left;
+  font-size: 12px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+.info-table td {
+  font-size: 15px;
+  font-weight: 600;
+  color: #000000;
+}
+
+/* =========================
+   MODULE TABLE
+   ========================= */
+.module-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.module-table thead th {
+  text-align: left;
+  font-size: 12px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #000000;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.module-table tbody tr {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.module-table td {
+  padding: 22px 0;
+  vertical-align: top;
+}
+
+/* =========================
+   MODULE TITLE
+   ========================= */
+.module-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #000000;
+}
+
+/* =========================
+   TOPIC LIST
+   ========================= */
+.topic-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.topic-list li {
+  padding: 6px 0;
+  font-size: 14px;
+  color: #000000;
+}
+
+/* =========================
+   ACTION AREA
+   ========================= */
+.action-area {
+  margin-top: 80px;
+}
+
+/* =========================
+   ENROLL BUTTON (NEON)
+   ========================= */
+.enroll-btn {
+  height: 62px;
+  padding: 0 42px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9) !important;
+  color: #020617 !important;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.35);
+}
+
+.enroll-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 36px rgba(56, 189, 248, 0.45);
+}
+
+/* =========================
+   NOT FOUND
+   ========================= */
+.not-found {
+  text-align: center;
+  padding: 160px 0;
+}
+
+.not-found h2 {
+  font-size: 34px;
+  font-weight: 800;
+  color: #000000;
+}
+
+.not-found p {
+  margin-top: 14px;
+  font-size: 15px;
+  color: #000000;
+}

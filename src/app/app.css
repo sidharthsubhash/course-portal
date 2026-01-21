@@ -1,0 +1,6 @@
+.container {
+  padding: 22px;
+  padding-top: 100px; /* increase a bit because title is bigger */
+  min-height: 100vh;
+  background: #ffffff;
+}

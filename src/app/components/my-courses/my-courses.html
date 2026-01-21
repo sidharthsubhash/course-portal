@@ -1,0 +1,46 @@
+<div class="mycourses-wrapper">
+
+  <div class="mycourses-card">
+    <h2 class="mycourses-title">My Enrolled Courses</h2>
+
+    <!-- Empty State -->
+    <div *ngIf="enrollments.length === 0" class="empty-box">
+      <h3>No enrollments found</h3>
+      <p>Please enroll in a course to see it here.</p>
+    </div>
+
+    <!-- Table -->
+    <div *ngIf="enrollments.length > 0" class="table-area">
+     <table class="enroll-table">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Student Name</th>
+      <th>Course Name</th>
+      <th>Enrolled Date</th>
+      <th>Email</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let e of enrollments; let i = index">
+      <td>{{ i + 1 }}</td>
+      <td class="student-name">{{ e.studentName }}</td>
+      <td class="course-name">{{ e.courseTitle }}</td>
+      <td>{{ e.enrolledDate }}</td>
+      <td>{{ e.studentEmail }}</td>
+      <td>
+        <button class="remove-btn" (click)="remove(e.id)">
+          Remove
+        </button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+    </div>
+
+  </div>
+
+</div>

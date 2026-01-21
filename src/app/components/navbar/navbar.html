@@ -1,0 +1,20 @@
+<mat-toolbar class="navbar">
+
+  <!-- Left spacer -->
+  <span class="side-space"></span>
+
+  <!-- Center title -->
+  <span class="brand">DevStack</span>
+
+  <!-- Right buttons -->
+  <span class="nav-right">
+    <button mat-button routerLink="/" routerLinkActive="active-link" [routerLinkActiveOptions]="{ exact: true }">
+      Courses
+    </button>
+
+    <button mat-button routerLink="/my-courses" routerLinkActive="active-link">
+      My Courses
+    </button>
+  </span>
+
+</mat-toolbar>

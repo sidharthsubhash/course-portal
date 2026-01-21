@@ -1,0 +1,96 @@
+/* Page Heading */
+.page-heading {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 32px;
+}
+
+/* Grid */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 28px;
+}
+
+/* Card */
+.course-card {
+  padding: 26px 28px;
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Top meta */
+.top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.category {
+  font-size: 12px;
+  font-weight: 500;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.level {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f8fafc;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+}
+
+/* Title */
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #020617;
+  margin: 0 0 10px;
+}
+
+/* Description */
+.description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+/* Meta */
+.meta {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Footer */
+.footer {
+  margin-top: 22px;
+  text-align: right;
+}
+
+/* Button as text link */
+.link-btn {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0f172a !important;
+  padding: 0;
+  min-width: auto;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}

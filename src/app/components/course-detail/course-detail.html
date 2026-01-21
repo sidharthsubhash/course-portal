@@ -1,0 +1,79 @@
+<div *ngIf="course; else notFound" class="detail-wrapper">
+
+  <!-- Title Section -->
+  <div class="title-card">
+    <h2 class="course-title">{{ course.title }}</h2>
+    <p class="course-desc">{{ course.description }}</p>
+
+    <div class="info-badges">
+      <span class="badge">⏳ {{ course.duration }}</span>
+      <span class="badge">🎯 {{ course.level }}</span>
+      <span class="badge">📌 {{ course.category }}</span>
+    </div>
+  </div>
+
+  <!-- Instructor Section -->
+  <div class="section-card">
+    <h3 class="section-heading">Instructor Details</h3>
+
+    <table class="info-table">
+      <tr>
+        <th>Name</th>
+        <td>{{ course.instructor.name }}</td>
+      </tr>
+      <tr>
+        <th>Email</th>
+        <td>{{ course.instructor.email }}</td>
+      </tr>
+      <tr>
+        <th>Experience</th>
+        <td>{{ course.instructor.experience }} years</td>
+      </tr>
+      <tr>
+        <th>Specialization</th>
+        <td>{{ course.instructor.specialization }}</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Modules Section -->
+  <div class="section-card">
+    <h3 class="section-heading">Course Modules</h3>
+
+    <table class="module-table">
+      <thead>
+        <tr>
+          <th style="width: 25%">Module</th>
+          <th>Topics Covered</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let m of course.modules">
+          <td class="module-title">{{ m.title }}</td>
+          <td>
+            <ul class="topic-list">
+              <li *ngFor="let t of m.topics">{{ t }}</li>
+            </ul>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Enroll Button -->
+  <div class="action-area">
+    <button mat-raised-button color="accent" class="enroll-btn"
+            [routerLink]="['/enroll', course.id]">
+      Enroll Now
+    </button>
+  </div>
+
+</div>
+
+<ng-template #notFound>
+  <div class="not-found">
+    <h2>Course Not Found</h2>
+    <p>Please go back and select a valid course.</p>
+  </div>
+</ng-template>

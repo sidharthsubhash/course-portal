@@ -1,0 +1,160 @@
+/* =========================
+   PAGE WRAPPER
+   ========================= */
+.enroll-wrapper {
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  background: linear-gradient(
+    180deg,
+    #f4f8ff 0%,
+    #f8fbff 40%,
+    #ffffff 100%
+  );
+
+  font-family: 'Inter', sans-serif;
+  color: #1e293b;
+}
+
+/* =========================
+   CARD CONTAINER
+   ========================= */
+.enroll-card {
+  width: 100%;
+  max-width: 560px;
+  padding: 42px 40px;
+
+  background: #ffffff;
+  border-radius: 16px;
+
+  border: 1px solid #e6ecf5;
+  box-shadow:
+    0 10px 24px rgba(30, 58, 138, 0.06);
+}
+
+/* =========================
+   TITLE
+   ========================= */
+.enroll-title {
+  font-size: 34px;
+  font-weight: 700;
+  text-align: center;
+  color: #0f172a;
+  margin-bottom: 10px;
+  letter-spacing: -0.4px;
+}
+
+/* =========================
+   SUBTITLE
+   ========================= */
+.enroll-subtitle {
+  text-align: center;
+  font-size: 15px;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.course-name {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* =========================
+   COURSE META BADGE
+   ========================= */
+.course-badge {
+  display: block;
+  margin: 0 auto 34px;
+  width: fit-content;
+
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 500;
+
+  color: #2563eb;
+  background: #eef4ff;
+  border: 1px solid #dbe6ff;
+  border-radius: 999px;
+}
+
+/* =========================
+   FORM
+   ========================= */
+.enroll-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* =========================
+   MATERIAL INPUTS (LIGHT)
+   ========================= */
+.full {
+  width: 100%;
+}
+
+/* Label */
+::ng-deep .mat-form-field-label {
+  color: #64748b !important;
+  font-weight: 500;
+}
+
+/* Outline */
+::ng-deep .mat-form-field-outline {
+  color: #cbd5e1 !important;
+}
+
+/* Input text */
+::ng-deep .mat-input-element {
+  color: #0f172a !important;
+  font-weight: 500;
+}
+
+/* Focus */
+::ng-deep .mat-form-field.mat-focused .mat-form-field-outline-thick {
+  color: #2563eb !important;
+}
+
+/* =========================
+   BUTTON AREA
+   ========================= */
+.btn-area {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+/* =========================
+   SUBMIT BUTTON
+   ========================= */
+.submit-btn {
+  height: 54px;
+  padding: 0 40px;
+
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+
+  background: linear-gradient(
+    135deg,
+    #3b82f6,
+    #2563eb
+  ) !important;
+
+  color: #ffffff !important;
+  border-radius: 999px !important;
+  border: none;
+
+  box-shadow:
+    0 8px 20px rgba(37, 99, 235, 0.25);
+  transition: all 0.25s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 12px 28px rgba(37, 99, 235, 0.35);
+}

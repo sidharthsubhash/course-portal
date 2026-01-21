@@ -1,0 +1,35 @@
+<div class="enroll-wrapper">
+
+  <div class="enroll-card">
+    <h2 class="enroll-title">Course Enrollment</h2>
+
+    <p class="enroll-subtitle">
+      Enroll for: <span class="course-name">{{ course?.title }}</span>
+    </p>
+
+    <div class="course-badge">
+      📌 {{ course?.category }} | 🎯 {{ course?.level }} | ⏳ {{ course?.duration }}
+    </div>
+
+    <form [formGroup]="enrollForm" (ngSubmit)="submitForm()" class="enroll-form">
+
+      <mat-form-field appearance="outline" class="full">
+        <mat-label>Student Name</mat-label>
+        <input matInput formControlName="studentName" placeholder="Enter your full name" />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full">
+        <mat-label>Email Address</mat-label>
+        <input matInput formControlName="studentEmail" placeholder="Enter your email" />
+      </mat-form-field>
+
+      <div class="btn-area">
+        <button mat-raised-button type="submit" class="submit-btn">
+          Submit Enrollment
+        </button>
+      </div>
+
+    </form>
+  </div>
+
+</div>
